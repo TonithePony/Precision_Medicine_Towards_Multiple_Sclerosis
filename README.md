@@ -1,6 +1,3 @@
-# Precision_Medicine_Towards_Multiple_Sclerosis
-Imported from Google Colab
-
 # Precision Medicine Towards Women’s Multiple Sclerosis Progression Using Machine Learning Models
 
 **Yutong Chen**
